@@ -1,0 +1,17 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE and operating system files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
